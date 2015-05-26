@@ -1,1 +1,1 @@
-![OpenPlotter](http://campus.sailoog.com/pluginfile.php/744/mod_label/intro/openplotter2.png)
+![OpenPlotter](http://sailoog.gitbooks.io/openplotter-documentation/content/en/openplotter_rpi.png)
