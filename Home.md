@@ -27,9 +27,9 @@ paho-mqtt pyudev pyrtlsdr pynmea2 twython
 
 ## Installing Signal K
 
-OpenPlotter assumes that you are installing Siganl K in ~/.config/signalk-server-node/
-
 http://signalk.org/installation.html
+
+OpenPlotter assumes that you are installing Signal K in ~/.config/signalk-server-node/
 
 Add a file _signalk-server-node/bin/openplotter_ with execution permission containing:
 
@@ -100,3 +100,27 @@ Add a file _signalk-server-node/settings/openplotter-settings.json_ containing:
 `}`
 
 Replace port 10110 by 10111 in _signalk-server-node/lib/interfaces/nmea-tcp.js_
+
+## Compiling packages
+
+https://github.com/sailoog/pgroup.git
+
+https://github.com/sailoog/rpitx.git
+
+https://github.com/sailoog/csdr.git
+
+https://github.com/sailoog/librtlsdr.git
+
+https://github.com/sailoog/qtcsdr.git
+
+https://github.com/sailoog/kalibrate-rtl.git
+
+https://github.com/sailoog/aisdecoder.git
+
+https://github.com/sailoog/kplex.git
+
+https://github.com/sailoog/canboat.git
+
+https://github.com/sailoog/geomag.git
+
+https://github.com/sailoog/RTIMULib2.git
