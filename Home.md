@@ -181,4 +181,36 @@ http://www.zygrib.org/#section_debian
 
 `[RASPBIAN]`
 
+## Settings
 
+* Create a file _/etc/modprobe.d/blacklist.conf_ containing:
+
+blacklist dvb_usb_rtl28xxu
+
+blacklist rtl2832
+
+blacklist rtl2830
+
+* Add to the end of _/etc/sysctl.conf_:
+
+`net.ipv4.ip_forward=1`
+
+* Add a file _~/.gammurc_ containing:
+
+[gammu]
+
+port = 
+
+model = 
+
+connection = 
+
+synchronizetime = yes
+
+logfile = 
+
+logformat = nothing
+
+use_locking = 
+
+gammuloc = 
