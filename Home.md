@@ -248,4 +248,4 @@ Net    localhost:10110 1        UDP            Output                In: None, O
 
 `python ~/.config/openplotter/openplotter.py`
 
-Probably the system will complain about missed packages. Install packages and make the code changes you need and report your experience please. Good luck!!!
+Probably the system will complain about missed packages. Install required packages, make the code changes you need and report your experience please. Good luck!!!
