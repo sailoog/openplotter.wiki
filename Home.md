@@ -238,3 +238,14 @@ http://www.zygrib.org/#section_debian
 
 * Make auto-run this file at startup _~/.config/openplotter/startup.py_
 
+## OpenCPN connections
+
+Net    localhost:10110 1        TCP            Input                In: None, Out: None
+
+Net    localhost:10110 1        UDP            Output                In: None, Out: Send RMB
+
+## Running OpenPlotter
+
+`python ~/.config/openplotter/openplotter.py`
+
+Probably the system will complain about missed packages. Install packages and make the code changes you need and report your experience please. Good luck!!!
