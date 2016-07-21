@@ -27,5 +27,18 @@ paho-mqtt pyudev pyrtlsdr pynmea2 twython
 
 ## Installing Signal K
 
+OpenPlotter assumes that you are installing Siganl K in ~/.config/signalk-server-node/
+
 http://signalk.org/installation.html
+
+Add a file signalk-server-node/bin/openplotter containing:
+
+`#!/bin/bash`
+
+`DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"`
+
+`$DIR/signalk-server -s ./settings/openplotter-settings.json $*`
+
+
+
 
