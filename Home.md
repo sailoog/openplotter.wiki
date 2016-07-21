@@ -98,3 +98,5 @@ Add a file _signalk-server-node/settings/openplotter-settings.json_ containing:
 	`],`
 	`"interfaces" : {}`
 `}`
+
+Replace port 10110 by 10111 in _signalk-server-node/lib/interfaces/nmea-tcp.js_
