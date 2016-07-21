@@ -1,12 +1,24 @@
+# Building OpenPlotter
 ---
 
-**Obsolete, working on a new version!**
+**Valid for v0.8.0**
 
 ---
 
+Instructions in case you want to migrate OpenPlotter to another board different than the Raspberry Pi running some Debian system derivative. Probably, You will also have to do some adaptations in OpenPlotter code.
 
-Welcome to the openplotter wiki!
+# Extra sources
 
-**OpenPlotter** can work on [Debian](https://www.debian.org) and derivatives.
+Add OpenCPN sources: 
 
-Navigate through the right menu  --->
+https://launchpad.net/~opencpn/+archive/ubuntu/opencpn
+
+http://opencpn.org/ocpn/start_install-ubuntu-ppa
+
+## Required packages
+
+cmake gettext gpsd python-w1thermsensor i2c-tools x11vnc xrdp python-wxgtk3.0 hostapd dnsmasq network-manager network-manager-gnome rfkill mpg123 python-gammu gammu mosquitto libusb-1.0-0-dev libfftw3-dev nmap qt5-default qt5-qmake libbz2-dev libproj-dev libnova-dev nettle-dev libqt4-dev libasound2-dev libpulse-dev libtool autoconf automake liboctave-dev python-dev python-matplotlib iceweasel opencpn opencpn-plugin-aisradar opencpn-plugin-br24radar opencpn-plugin-calculator opencpn-plugin-dr opencpn-plugin-draw opencpn-plugin-gradar opencpn-plugin-gxradar opencpn-plugin-launcher opencpn-plugin-nmeaconverter opencpn-plugin-ocpndebugger opencpn-plugin-otcurrent opencpn-plugin-projections opencpn-plugin-rotationctrl opencpn-plugin-s63 opencpn-plugin-sweepplot opencpn-plugin-tidefinder opencpn-plugin-vdr opencpn-plugin-celestial opencpn-plugin-climatology opencpn-plugin-climatology-data opencpn-plugin-findit opencpn-plugin-iacfleet opencpn-plugin-logbookkonni opencpn-plugin-polar opencpn-plugin-rtlsdr opencpn-plugin-statusbar opencpn-plugin-watchdog opencpn-plugin-weatherfax opencpn-plugin-weatherrouting opencpn-plugin-objsearch opencpn-plugin-route opencpn-plugin-sar opencpn-plugin-squiddio
+
+These packages are for Raspbian distribution. You may need some extra packages not present by default in your Debian derivative distribution.
+
+
