@@ -31,7 +31,7 @@ OpenPlotter assumes that you are installing Siganl K in ~/.config/signalk-server
 
 http://signalk.org/installation.html
 
-Add a file signalk-server-node/bin/openplotter containing:
+Add a file _signalk-server-node/bin/openplotter_ with execution permission containing:
 
 `#!/bin/bash`
 
@@ -39,6 +39,62 @@ Add a file signalk-server-node/bin/openplotter containing:
 
 `$DIR/signalk-server -s ./settings/openplotter-settings.json $*`
 
+Add a file _signalk-server-node/settings/openplotter-settings.json_ containing:
 
-
-
+`{`
+	`"vessel" : {`
+		`"name" : "OpenPlotter",`
+		`"uuid" : "xxxxxxxx"`
+	`},`
+	`"pipedProviders" : [{`
+			`"pipeElements" : [{`
+					`"type" : "providers/tcp",`
+					`"options" : {`
+						`"host" : "127.0.0.1",`
+						`"port" : "10110"`
+					`}`
+				`}, {`
+					`"type" : "providers/nmea0183-signalk",`
+					`"optionMappings" : [{`
+							`"toOption" : "selfId",`
+							`"fromAppProperty" : "selfId"`
+						`}, {`
+							`"toOption" : "selfType",`
+							`"fromAppProperty" : "selfType"`
+						`}`
+					`]`
+				`}`
+			`],`
+			`"id" : "kplex_output"`
+		`}, {`
+			`"pipeElements" : [{`
+					`"type" : "providers/udp",`
+					`"options" : {`
+						`"port" : "7777"`
+					`}`
+				`}, {`
+					`"type" : "providers/liner"`
+				`}, {`
+					`"type" : "providers/from_json"`
+				`}`
+			`],`
+			`"id" : "OP_sensors"`
+		`}, {`
+			`"pipeElements" : [{`
+					`"type" : "providers/execute",`
+					`"options" : {`
+						`"command" : "actisense-serial /dev/ttyOP_N2K"`
+					`}`
+				`}, {`
+					`"type" : "providers/liner"`
+				`}, {`
+					`"type" : "providers/n2kAnalyzer"`
+				`}, {`
+					`"type" : "providers/n2k-signalk"`
+				`}`
+			`],`
+			`"id" : "CAN-USB"`
+		`}`
+	`],`
+	`"interfaces" : {}`
+`}`
