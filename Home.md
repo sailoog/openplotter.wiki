@@ -31,7 +31,7 @@ http://signalk.org/installation.html
 
 OpenPlotter assumes that you are installing Signal K in ~/.config/signalk-server-node/
 
-Add a file _signalk-server-node/bin/openplotter_ with execution permission containing:
+* Add a file _signalk-server-node/bin/openplotter_ with execution permission containing:
 
 `#!/bin/bash`
 
@@ -39,7 +39,7 @@ Add a file _signalk-server-node/bin/openplotter_ with execution permission conta
 
 `$DIR/signalk-server -s ./settings/openplotter-settings.json $*`
 
-Add a file _signalk-server-node/settings/openplotter-settings.json_ containing:
+* Add a file _signalk-server-node/settings/openplotter-settings.json_ containing:
 
 `{`
 	`"vessel" : {`
@@ -99,7 +99,7 @@ Add a file _signalk-server-node/settings/openplotter-settings.json_ containing:
 	`"interfaces" : {}`
 `}`
 
-Replace port 10110 by 10111 in _signalk-server-node/lib/interfaces/nmea-tcp.js_
+* Replace port 10110 by 10111 in _signalk-server-node/lib/interfaces/nmea-tcp.js_
 
 ## Compiling packages
 
@@ -124,3 +124,61 @@ https://github.com/sailoog/canboat.git
 https://github.com/sailoog/geomag.git
 
 https://github.com/sailoog/RTIMULib2.git
+
+## Compiling Zygrib
+
+http://www.zygrib.org/#section_debian
+
+## Installing OpenPlotter
+
+* Clone OpenPlotter repository
+
+`cd`
+
+`cd .config`
+
+`git clone https://github.com/sailoog/openplotter.git`
+
+* Add to the top of _/boot/config.txt_
+
+`[OPENPLOTTER]`
+
+`#HEADLESS`
+
+`# uncomment to force screen resolution (only VNC remote desktop)`
+
+`#framebuffer_width=800`
+
+`#framebuffer_height=600`
+
+`# uncomment to set WiFi access point. wlan0, wlan1, wlan2 ... default=wlan0`
+
+`#device=wlan0`
+
+`# uncomment to set WiFi access point. SSID must have a maximum of 32 characters, default=OpenPlotter`
+
+`#ssid=OpenPlotter`
+
+`# uncomment to set WiFi access point. Password must have a minimum of 8 characters, default=12345678`
+
+`#pass=12345678`
+
+`# uncomment to set WiFi access point. b=IEEE 802.11b, g=IEEE 802.11g, defaul=g`
+
+`#hw_mode=g`
+
+`# uncomment to set WiFi access point. 1 to 11, default=6`
+
+`#channel=6`
+
+`# uncomment to set WiFi access point. 1=WPA, 2=WPA2, 3=both, default=2`
+
+`#wpa=2`
+
+`# uncomment to select device connected to Internet and share connection. wlan0, wlan1, wlan2 ... default=0`
+
+`#share=0`
+
+`[RASPBIAN]`
+
+
