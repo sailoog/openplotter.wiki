@@ -214,3 +214,13 @@ logformat = nothing
 use_locking = 
 
 gammuloc = 
+
+
+* Add a file _/etc/mosquitto/conf.d/openplotter.conf_ containing:
+
+allow_anonymous false
+
+password_file /etc/mosquitto/passwd.pw
+
+* Make auto-run this file at startup _~/.config/openplotter/startup.py_
+
