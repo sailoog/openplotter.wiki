@@ -185,42 +185,56 @@ http://www.zygrib.org/#section_debian
 
 * Create a file _/etc/modprobe.d/blacklist.conf_ containing:
 
-blacklist dvb_usb_rtl28xxu
+`blacklist dvb_usb_rtl28xxu`
 
-blacklist rtl2832
+`blacklist rtl2832`
 
-blacklist rtl2830
+`blacklist rtl2830`
+
+* Add a file _~/.gammurc_ containing:
+
+`[gammu]`
+
+`port = `
+
+`model = `
+
+`connection = `
+
+`synchronizetime = yes`
+
+`logfile = `
+
+`logformat = nothing`
+
+`use_locking = `
+
+`gammuloc = `
+
+* Add a file _/etc/mosquitto/conf.d/openplotter.conf_ containing:
+
+`allow_anonymous false`
+
+`password_file /etc/mosquitto/passwd.pw`
+
+* Add a file _/etc/polkit-1/localauthority/50-local.d/org.freedesktop.NetworkManager.pkla_ containing:
+
+`[nm-applet]`
+
+`Identity=unix-group:netdev`
+
+`Action=org.freedesktop.NetworkManager.*`
+
+`ResultAny=yes`
+
+`ResultInactive=no`
+
+`ResultActive=yes`
+
 
 * Add to the end of _/etc/sysctl.conf_:
 
 `net.ipv4.ip_forward=1`
-
-* Add a file _~/.gammurc_ containing:
-
-[gammu]
-
-port = 
-
-model = 
-
-connection = 
-
-synchronizetime = yes
-
-logfile = 
-
-logformat = nothing
-
-use_locking = 
-
-gammuloc = 
-
-
-* Add a file _/etc/mosquitto/conf.d/openplotter.conf_ containing:
-
-allow_anonymous false
-
-password_file /etc/mosquitto/passwd.pw
 
 * Make auto-run this file at startup _~/.config/openplotter/startup.py_
 
